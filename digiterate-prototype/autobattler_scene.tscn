@@ -1,8 +1,9 @@
 [gd_scene format=3 uid="uid://hhmaqd5q4wnk"]
 
-[ext_resource type="Script" uid="uid://bnbx6kld8fuv0" path="res://autobattler_scene.gd" id="1_iqpwx"]
-[ext_resource type="Script" uid="uid://d3bcb1togpix2" path="res://enemy_board.gd" id="2_8xnc3"]
-[ext_resource type="Script" uid="uid://k7f17vsfxpep" path="res://player_board.gd" id="3_dte7h"]
+[ext_resource type="Script" uid="uid://bnbx6kld8fuv0" path="res://Scripts/autobattler_scene.gd" id="1_iqpwx"]
+[ext_resource type="Script" uid="uid://d3bcb1togpix2" path="res://Scripts/enemy_board.gd" id="2_8xnc3"]
+[ext_resource type="Script" uid="uid://k7f17vsfxpep" path="res://Scripts/player_board.gd" id="3_dte7h"]
+[ext_resource type="Script" uid="uid://bx6df0e8wbl7m" path="res://Scripts/round_manager.gd" id="4_dte7h"]
 
 [node name="AutobattlerScene" type="Node2D" unique_id=1835693712]
 script = ExtResource("1_iqpwx")
@@ -32,3 +33,4 @@ offset_bottom = 40.0
 [node name="QuickhackManager" type="Node2D" parent="." unique_id=1677216353]
 
 [node name="RoundManager" type="Node2D" parent="." unique_id=583588921]
+script = ExtResource("4_dte7h")

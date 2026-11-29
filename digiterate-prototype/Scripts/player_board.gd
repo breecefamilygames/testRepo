@@ -24,7 +24,9 @@ func place_unit(unit_data: UnitData, position: Vector2) -> void:
 	player_state.play_unit(unit_data)
 
 func get_units() -> Array[Unit]:
-	return units.filter(func(u): return is_instance_valid(u))
+	var valid_units: Array[Unit] = []
+	valid_units.assign(units.filter(func(u): return is_instance_valid(u)))
+	return valid_units
 
 func clear_player_units() -> void:
 	for u in units:

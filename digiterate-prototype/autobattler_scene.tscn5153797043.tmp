@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://hhmaqd5q4wnk"]
+
+[ext_resource type="Script" uid="uid://bnbx6kld8fuv0" path="res://Scripts/autobattler_scene.gd" id="1_iqpwx"]
+[ext_resource type="Script" uid="uid://d3bcb1togpix2" path="res://Scripts/enemy_board.gd" id="2_8xnc3"]
+[ext_resource type="Script" uid="uid://k7f17vsfxpep" path="res://Scripts/player_board.gd" id="3_dte7h"]
+[ext_resource type="Script" uid="uid://bx6df0e8wbl7m" path="res://Scripts/round_manager.gd" id="4_dte7h"]
+
+[node name="AutobattlerScene" type="Node2D" unique_id=1835693712]
+script = ExtResource("1_iqpwx")
+
+[node name="EnemyBoard" type="Node2D" parent="." unique_id=1419337636]
+script = ExtResource("2_8xnc3")
+
+[node name="PlayerBoard" type="Node2D" parent="." unique_id=1763185803]
+script = ExtResource("3_dte7h")
+
+[node name="UIRoot" type="Control" parent="." unique_id=1794765350]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="PrepUI" type="Control" parent="UIRoot" unique_id=1401591043]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="CombatUI" type="Control" parent="UIRoot" unique_id=961437716]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="QuickhackManager" type="Node2D" parent="." unique_id=1677216353]
+
+[node name="RoundManager" type="Node2D" parent="." unique_id=583588921]
+script = ExtResource("4_dte7h")

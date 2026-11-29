@@ -23,7 +23,7 @@ func start_prep_phase() -> void:
 	enemy_board.setup_enemy_units(round_manager.get_enemy_layout_for_round())
 	player_board.clear_player_units()
 	# Show deck, memory, etc.
-	prep_ui.init_for_round(round_manager.current_round)
+	#prep_ui.init_for_round(round_manager.current_round) TODO implement this
 
 func start_combat_phase() -> void:
 	current_phase = Phase.COMBAT

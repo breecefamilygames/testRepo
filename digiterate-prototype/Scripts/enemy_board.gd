@@ -18,7 +18,7 @@ func setup_enemy_units(layout: Array) -> void:
 
 	for entry in layout:
 		# entry should be { data: UnitData, pos: Vector2 }
-		spawn_enemy(entry.data, entry.pos)
+		spawn_enemy(entry["data"], entry["position"])
 
 func get_units() -> Array[Unit]:
 	return units.filter(func(u): return is_instance_valid(u))

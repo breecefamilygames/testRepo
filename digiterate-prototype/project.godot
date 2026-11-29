@@ -11,8 +11,13 @@ config_version=5
 [application]
 
 config/name="Digiterate Prototype"
+run/main_scene="uid://hhmaqd5q4wnk"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
+
+[autoload]
+
+PlayerState="*uid://g2svoot4rqa2"
 
 [display]
 
